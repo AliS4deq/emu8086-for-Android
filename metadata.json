@@ -1,0 +1,6 @@
+{
+  "name": "emu8086",
+  "description": "Classic 16-bit Intel 8086 Microprocessor Emulator, Two-Pass Assembler, and Interactive DOS Debugger",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
