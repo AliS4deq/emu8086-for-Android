@@ -89,6 +89,4 @@ A high-fidelity, native Android replica of the classic desktop **Emulator 8086 (
 
 ## Author
 
-## Author
-
 Developed by **Ali Sadeq (`AliS4deq`)** as part of a voluntary extracurricular activity at the **Department of Computer Engineering, College of Engineering, Al-Iraqia University**.
