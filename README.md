@@ -76,12 +76,14 @@ A high-fidelity, native Android replica of the classic desktop **Emulator 8086 (
 
 ## Screenshots
 
-<!-- Add your tablet and phone screenshots inside a `screenshots/` folder in the repository and uncomment the lines below -->
-<!--
-![Code Editor](screenshots/editor.png)
-![Emulator Debugger](screenshots/emulator.png)
-![Extended Value Viewer](screenshots/viewer.png)
--->
+### Tablet View
+![Tablet Code Editor](screenshots/tablet-editor.jpg)
+![Tablet Emulator with Extended Value Viewer](screenshots/tablet-viewer.jpg)
+![Tablet Emulator with DOS Console](screenshots/tablet-console.jpg)
+
+### Phone View (Landscape)
+![Phone Code Editor](screenshots/phone-editor.jpg)
+![Phone Emulator](screenshots/phone-emulator.jpg)
 
 ---
 
